@@ -4,6 +4,7 @@ class CubejsCli < Formula
   url "https://registry.npmjs.org/cubejs-cli/-/cubejs-cli-1.3.81.tgz"
   sha256 "3d373f7ac874a754f07d23be1d9333c2d87f57e2ccdf34edc9ebf9cf38caae9c"
   license "Apache-2.0"
+  revision 1
 
   bottle do
     sha256 cellar: :any,                 arm64_tahoe:   "b9b7a449bcfcd7762e7d41ddbda15af7c319827ba184aac021c4cf65c28961df"
