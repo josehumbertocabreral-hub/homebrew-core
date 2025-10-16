@@ -4,6 +4,7 @@ class SqlLanguageServer < Formula
   url "https://registry.npmjs.org/sql-language-server/-/sql-language-server-1.7.1.tgz"
   sha256 "c92fe8ae8756f86bc893ec3dff6d85653de242eb671af0430807064db79d9cd6"
   license "MIT"
+  revision 1
 
   no_autobump! because: :requires_manual_review
 
