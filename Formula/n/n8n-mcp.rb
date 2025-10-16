@@ -4,6 +4,7 @@ class N8nMcp < Formula
   url "https://registry.npmjs.org/n8n-mcp/-/n8n-mcp-2.19.6.tgz"
   sha256 "c616452bf65a40a0617ffe986b333a00d2db7c1bf8d4c8044e26b6089e8220c5"
   license "MIT"
+  revision 1
 
   bottle do
     sha256 cellar: :any_skip_relocation, arm64_tahoe:   "afe7d483be9ff2ecfe9b3703766f3dbd6f5c3aada7b94269be823896d14ca9ca"
