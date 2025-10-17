@@ -1,8 +1,8 @@
 class Tbox < Formula
   desc "Glib-like multi-platform C library"
   homepage "https://github.com/tboox/tbox"
-  url "https://github.com/tboox/tbox/archive/refs/tags/v1.7.6.tar.gz"
-  sha256 "2622de5473b8f2e94b800b86ff6ef4a535bc138c61c940c3ab84737bb94a126a"
+  url "https://github.com/tboox/tbox/archive/refs/tags/v1.7.8.tar.gz"
+  sha256 "eda4ea0fe53b55594a0c4842fcf1f3510fec5b183936142873c47455fdaefa4a"
   license "Apache-2.0"
   head "https://github.com/tboox/tbox.git", branch: "master"
 
