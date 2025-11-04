@@ -1,18 +1,18 @@
 class Infisical < Formula
   desc "CLI for Infisical"
   homepage "https://infisical.com/docs/cli/overview"
-  url "https://github.com/Infisical/cli/archive/refs/tags/v0.43.8.tar.gz"
-  sha256 "e0e4a529f6b3ac11de9b9fb271f019e1681fd9dde86b7a2481e006d9dfcf1435"
+  url "https://github.com/Infisical/cli/archive/refs/tags/v0.43.12.tar.gz"
+  sha256 "665c5b993d86cc2d04aac5ef3c72b3eef8381ab4e5b47f469c5446b007a190bb"
   license "MIT"
   head "https://github.com/Infisical/cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "8cdaf40d8c7a3756cd191472106d3163d76da7f8c1eb6b8059773d5ad63d6931"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "8cdaf40d8c7a3756cd191472106d3163d76da7f8c1eb6b8059773d5ad63d6931"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "8cdaf40d8c7a3756cd191472106d3163d76da7f8c1eb6b8059773d5ad63d6931"
-    sha256 cellar: :any_skip_relocation, sonoma:        "2f2f103eae9407d5016f935839e8cd986e768464a1e10ec6d7b07afb7586ca8c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "6bca2dcddf82adf824f8199686fa7acfdf350390176606d174adac4ffdf77ab7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4644b259e8a61138366f3474d2e3a6a7f5ebcf59c434899dde84258d5629b4a3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "e1e3c4d73d7496b7cd77a856ffdf8ca7d9a65447be9883c2b87667ebf319694a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e1e3c4d73d7496b7cd77a856ffdf8ca7d9a65447be9883c2b87667ebf319694a"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "e1e3c4d73d7496b7cd77a856ffdf8ca7d9a65447be9883c2b87667ebf319694a"
+    sha256 cellar: :any_skip_relocation, sonoma:        "3d0b118202d74f274f3261e5af183ecf7571fb7b70fb4a9397a9b0cdb325a150"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "87b936cd6efab311301267ad65520dd7a0ed2a56b0660579c680e252af6328c6"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "b469d84d78d0a911d2a30ba5b8cae6589efc2ffc8b2c932ff3247cf57c4d3ef4"
   end
 
   depends_on "go" => :build

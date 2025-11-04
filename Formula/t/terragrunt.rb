@@ -1,8 +1,8 @@
 class Terragrunt < Formula
   desc "Thin wrapper for Terraform e.g. for locking state"
   homepage "https://terragrunt.gruntwork.io/"
-  url "https://github.com/gruntwork-io/terragrunt/archive/refs/tags/v0.90.0.tar.gz"
-  sha256 "1b261a5bf0c9578504ae0e8d49f3ccb77e72a9b54615b09b61da095cb95f4f56"
+  url "https://github.com/gruntwork-io/terragrunt/archive/refs/tags/v0.91.1.tar.gz"
+  sha256 "85d37256d396484f0b4169b9c0cab15000156daea411b5696eeccca227db08b4"
   license "MIT"
 
   # Upstream creates releases that use a stable tag (e.g., `v1.2.3`) but are
@@ -14,12 +14,12 @@ class Terragrunt < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "427b9cee0fe9056250de4c5ea1a91748308e0febe927471360d2229e8ba801cb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "427b9cee0fe9056250de4c5ea1a91748308e0febe927471360d2229e8ba801cb"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "427b9cee0fe9056250de4c5ea1a91748308e0febe927471360d2229e8ba801cb"
-    sha256 cellar: :any_skip_relocation, sonoma:        "88cdef159e7cc816323a40704d654eec746f4c3cad9fee075012b938c7c57ec5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "719b583d8adee56e81e254376fde579c124958be21cbb7014515c45f057b2853"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8bc5da5793580b7fd4023899c2061ac8cb5e59312651aa13f000d65847040ba4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "d309af208e886d868a86acaac71bf6c17f55c64cc1905ceabc75f5f1133464c4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d309af208e886d868a86acaac71bf6c17f55c64cc1905ceabc75f5f1133464c4"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "d309af208e886d868a86acaac71bf6c17f55c64cc1905ceabc75f5f1133464c4"
+    sha256 cellar: :any_skip_relocation, sonoma:        "0cdd9e3854cfbcc5874458174f3610447e129bde335668114afa72702b1fb02d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "2f0285d1541133e45f68d079d54fbf03e81af169c27fe96b5b9b97c11c87b545"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "856f825c99ef83b6df874132a72c90d73701abccb497fe4391b86d72342a2078"
   end
 
   depends_on "go" => :build

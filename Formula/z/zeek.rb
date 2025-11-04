@@ -1,8 +1,8 @@
 class Zeek < Formula
   desc "Network security monitor"
   homepage "https://zeek.org/"
-  url "https://github.com/zeek/zeek/releases/download/v8.0.2/zeek-8.0.2.tar.gz"
-  sha256 "140d2e570812a8281e2e228a479da499a8c34260d44b9ba237aab0077f96a45c"
+  url "https://github.com/zeek/zeek/releases/download/v8.0.3/zeek-8.0.3.tar.gz"
+  sha256 "c178a85e502835cef9584e9a5cb049b4a6abc00bd2bd3c07d4bc3466e5df6eee"
   license "BSD-3-Clause"
   head "https://github.com/zeek/zeek.git", branch: "master"
 
@@ -12,12 +12,13 @@ class Zeek < Formula
   end
 
   bottle do
-    sha256 arm64_tahoe:   "206f08a85931e3834880d71f6bf5909b4b30df21fff83c6fbdf1227102cbbc0e"
-    sha256 arm64_sequoia: "52fb1dc1e716d4cf8ada9b17d516db33e6a350337a8a0ff04459065577ef84a0"
-    sha256 arm64_sonoma:  "bba42a9bab49b9b48562dffe82e7710c0716a8e260b2e1b61af46a8689b9c408"
-    sha256 sonoma:        "ebc2db220721e0801ef3f7c6cfa91fd3858d29f21c5f054b1fbde4d97374cfde"
-    sha256 arm64_linux:   "b9b22961c24bf11abce4f1e7a736b2b57c5ed114e69dcaca05ac25565eb77266"
-    sha256 x86_64_linux:  "b5e77777a4587f2ec90015575dd782c3e264701fcd54f9c7006e71c6c2cff163"
+    rebuild 1
+    sha256 arm64_tahoe:   "0edeaf58eb15735700f7f217f7936e9010e314a4724fc8daf742a55688c407b8"
+    sha256 arm64_sequoia: "aafd8012564786d628a5ca85331f9c718d22750b08c5b7447c1e37a41d629fc9"
+    sha256 arm64_sonoma:  "7cb65983bcc8dd5ff3d4befff4f9ed220f43ce1b39d83fe95e61c4e481f0ad1e"
+    sha256 sonoma:        "c9dc47e1b8d67104ff0f66c3875b06a378ec65f1e1cf9d00459a2d48bb1e2072"
+    sha256 arm64_linux:   "571dff895d843946edcfc9978aa1eaab5410c7584489072aa0b16e22e1657253"
+    sha256 x86_64_linux:  "df23e195c111cae0dc726efc6b695b0885ea22060655a75013f93905078aeb9c"
   end
 
   depends_on "bison" => :build
@@ -27,7 +28,7 @@ class Zeek < Formula
   depends_on "c-ares"
   depends_on "libmaxminddb"
   depends_on "openssl@3"
-  depends_on "python@3.13"
+  depends_on "python@3.14"
   depends_on "zeromq"
 
   uses_from_macos "krb5"
@@ -55,7 +56,7 @@ class Zeek < Formula
                     "-DCARES_LIBRARIES=#{Formula["c-ares"].opt_lib/shared_library("libcares")}",
                     "-DLibMMDB_LIBRARY=#{Formula["libmaxminddb"].opt_lib/shared_library("libmaxminddb")}",
                     "-DOPENSSL_ROOT_DIR=#{Formula["openssl@3"].opt_prefix}",
-                    "-DPYTHON_EXECUTABLE=#{which("python3.13")}",
+                    "-DPYTHON_EXECUTABLE=#{which("python3.14")}",
                     "-DZEEK_ETC_INSTALL_DIR=#{etc}",
                     "-DZEEK_LOCAL_STATE_DIR=#{var}",
                     *std_cmake_args

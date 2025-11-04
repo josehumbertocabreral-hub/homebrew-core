@@ -1,9 +1,10 @@
 class Netdata < Formula
   desc "Diagnose infrastructure problems with metrics, visualizations & alarms"
   homepage "https://www.netdata.cloud/"
-  url "https://github.com/netdata/netdata/releases/download/v2.7.1/netdata-v2.7.1.tar.gz"
-  sha256 "8ee20481472f1ceeb40f181a3699897dae5785afbd13d88d3e15d8e7f98f5e44"
+  url "https://github.com/netdata/netdata/releases/download/v2.7.2/netdata-v2.7.2.tar.gz"
+  sha256 "7f0ab7d3bc91cc23df305b07c7e2ea5d593db4547e00bd28674858b467e52ed7"
   license "GPL-3.0-or-later"
+  revision 1
 
   livecheck do
     url :stable
@@ -12,11 +13,11 @@ class Netdata < Formula
   end
 
   bottle do
-    sha256 arm64_tahoe:   "217d174723b4cd5a29dbcc4c5c48d5c1d1e636fb7e471804599cbb915333ee98"
-    sha256 arm64_sequoia: "9cb201e12b076bba2fcc411b6f3be01724123c5201c6b6886dcdf021a3d15591"
-    sha256 arm64_sonoma:  "9e96f037bbab593e4da6aaf9efc89dc376eb1c1050f1c66639a9931a05cda4e8"
-    sha256 sonoma:        "af6f9fdbb9cc78f026f52ac5cb9a105eab4d328f2ff6255a3f64b927cd2cd4d7"
-    sha256 x86_64_linux:  "706a70e30cd25b07520f67a6457bd391a7777dc7ad014094431a7f27ae08141e"
+    sha256 arm64_tahoe:   "369302f8d44766b8ffd69a484c044f70b52a0607f1db9e2223f48559e7ddd05a"
+    sha256 arm64_sequoia: "19d7dc00f58fe2d7e1c963124ba8416a081bf8609dea38ed66e5e3af170e0bdf"
+    sha256 arm64_sonoma:  "43aee017685c560710722320498ab597da0d0b9033dd5697fbf6041b1132ecad"
+    sha256 sonoma:        "0fd26b9bc5fc366a3be0ff08f7d678c995df7ebb5e8ab4568e4a74a68c8254ba"
+    sha256 x86_64_linux:  "63cd1254a3c88042f1337e67e1fd16de3a89404fdf415a77e3b6b3cc010d7bde"
   end
 
   depends_on "cmake" => :build

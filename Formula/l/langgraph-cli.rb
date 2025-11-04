@@ -3,30 +3,26 @@ class LanggraphCli < Formula
 
   desc "Command-line interface for deploying apps to the LangGraph platform"
   homepage "https://www.github.com/langchain-ai/langgraph"
-  url "https://files.pythonhosted.org/packages/08/90/13c1ae708d10298c7094dd527a57e12932cd0ae3f576e79fc32d41f458e5/langgraph_cli-0.4.3.tar.gz"
-  sha256 "241bc46e69b102dbb9fef6cc970cbee7064bd066005cfbbe5d575f34266b3ae4"
+  url "https://files.pythonhosted.org/packages/fd/d3/8799897f41ade873787f6184b7d0fd58b05260d3b80211b9ef917afe28da/langgraph_cli-0.4.4.tar.gz"
+  sha256 "bcc959c9270115e6b1be3971d98924552731d67ef2d4f2d05eadccf9b53d00a5"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "312febadcbcc1429a42614bad3550094c13b683dc29ab3006c21fa143775f993"
-    sha256 cellar: :any,                 arm64_sequoia: "07220790cbb9ebd321faa04fcf59c5da16dd1c4a874b8b8b9d3f88c66d86aab3"
-    sha256 cellar: :any,                 arm64_sonoma:  "c90c6958c9e81c431169d183a6735c08b8e9f3f4518e3e61131eb95939b57551"
-    sha256 cellar: :any,                 sonoma:        "3e07e05e1ecf79f5d2d0b0b878acd4e82881bcb2bbbf4fdaf5eec59eeeae99f8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "fc1b8251ed805a55f09c716d4dc565672af73c409400cb27aad2b96526f776ba"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "acf52a49f63b287c10a2aa0419a42ceeba12794a6ed22008834aad79539e97ab"
+    sha256 cellar: :any,                 arm64_tahoe:   "fc800c35bb34e6b44ea15cf44970f3c4f09fe705706b4d50548b1b3e92ca6df5"
+    sha256 cellar: :any,                 arm64_sequoia: "596ad819606c70693000a896770f962fe721b540ba52e7e226579860151d3104"
+    sha256 cellar: :any,                 arm64_sonoma:  "77152d5a7fbd9e85b5bf381b99bb2950b0d35126295643bf74bcd884d9f26cfd"
+    sha256 cellar: :any,                 sonoma:        "cc7b426abf5bce3d3b06e641f06c4d3974619faf834c20c04480da9461afd5e0"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "293f1b5bec96f433aa10e97e1a7069239e7c76da8c8a961a8fbb6c13f498c455"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "81c261d6f1eea96c6d8d6aa8b016293f8a57fb08e94d2d733e01e28295d54eac"
   end
 
   depends_on "rust" => :build # for orjson
-  depends_on "python@3.13"
+  depends_on "certifi" => :no_linkage
+  depends_on "python@3.14"
 
   resource "anyio" do
     url "https://files.pythonhosted.org/packages/c6/78/7d432127c41b50bccba979505f272c16cbcadcc33645d5fa3a738110ae75/anyio-4.11.0.tar.gz"
     sha256 "82a8d0b81e318cc5ce71a5f1f8b5c4e63619620b63141ef8c995fa0db95a57c4"
-  end
-
-  resource "certifi" do
-    url "https://files.pythonhosted.org/packages/4c/5b/b6ce21586237c77ce67d01dc5507039d444b630dd76611bbca2d8e5dcd91/certifi-2025.10.5.tar.gz"
-    sha256 "47c09d31ccf2acf0be3f701ea53595ee7e0b8fa08801c6624be771df09ae7b43"
   end
 
   resource "click" do
@@ -50,8 +46,8 @@ class LanggraphCli < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f1/70/7703c29685631f5a7590aa73f1f1d3fa9a380e654b86af429e0934a32f7d/idna-3.10.tar.gz"
-    sha256 "12f65c9b470abda6dc35cf8e63cc574b1c52b11df2c86030af0ac09b01b13ea9"
+    url "https://files.pythonhosted.org/packages/6f/6d/0703ccc57f3a7233505399edb88de3cbd678da106337b9fcde432b65ed60/idna-3.11.tar.gz"
+    sha256 "795dafcc9c04ed0c1fb032c2aa73654d8e8c5023a7df64a53f39190ada629902"
   end
 
   resource "langgraph-sdk" do

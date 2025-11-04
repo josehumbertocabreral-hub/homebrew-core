@@ -3,8 +3,8 @@ class LlamaCpp < Formula
   homepage "https://github.com/ggml-org/llama.cpp"
   # CMake uses Git to generate version information.
   url "https://github.com/ggml-org/llama.cpp.git",
-      tag:      "b6760",
-      revision: "9c7185dd28416cf67f5e3b268381f311b5e3da56"
+      tag:      "b6790",
+      revision: "41386cf365d894134ee0813d15e2f5d76f6a4d8e"
   license "MIT"
   head "https://github.com/ggml-org/llama.cpp.git", branch: "master"
 
@@ -19,12 +19,12 @@ class LlamaCpp < Formula
   end
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "03aca63e11c16243dd57d82d048164260a7f6e0b134e5e55c16fba031b6fd48d"
-    sha256 cellar: :any,                 arm64_sequoia: "f4639121d664bd886b049a216f2ad3cacf4c6087d16c81287669936999d4ab45"
-    sha256 cellar: :any,                 arm64_sonoma:  "3fdb8c80e4c30d8c47e6f383e735305c0e3e9561bffac7c284b32be2d1f37727"
-    sha256 cellar: :any,                 sonoma:        "78f5d1d59e183d09b52a50d31c6f80ab31eca2b1b9f31a866e8f16ab55ea02b3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "1478621f43a35f5f82cdc401a45aa3a43b24a6fd977d2ebb903d78ac67653f30"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0a5cda9ab459ca0510535a935145a4a72349683dc8f438fa62fe5d5dcc6aa999"
+    sha256 cellar: :any,                 arm64_tahoe:   "1000d8321b5ed179d3531b676c6194d3dda8344be6006b4a7dee4a4d2343c246"
+    sha256 cellar: :any,                 arm64_sequoia: "ee0aa5fa2c2068fb1e609d3582b397273d6a03c2f55975a0d5edc8102d018f0a"
+    sha256 cellar: :any,                 arm64_sonoma:  "ba774906315c5c476087139a1c0ecf5a25e7dfda7e493b5fb872c98812a5eecb"
+    sha256 cellar: :any,                 sonoma:        "38e399a75480a476f2ccb67f2bc36825e6139007cf1542058fa0616f8a7a1e14"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "c3cfd8f40a87d61a36fb7e8cb6d45ae164fb0ef0c9a757038a3db115285c1ec8"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "786f10af6607c47743f418df09fba1ff699b7c1beb35ffd72bbfd7d56de53936"
   end
 
   depends_on "cmake" => :build

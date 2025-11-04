@@ -1,18 +1,18 @@
 class Openapi < Formula
   desc "CLI tools for working with OpenAPI, Arazzo and Overlay specifications"
   homepage "https://github.com/speakeasy-api/openapi"
-  url "https://github.com/speakeasy-api/openapi/archive/refs/tags/v1.9.0.tar.gz"
-  sha256 "e35ed3994102f81ab6c1fc294cad0f231407ca4beed8a1f46d68dff0cc75dfdb"
+  url "https://github.com/speakeasy-api/openapi/archive/refs/tags/v1.11.0.tar.gz"
+  sha256 "2eed32b7610ce6a61c2acde863b92034838929f8ea91e270655d450ffd768aed"
   license "MIT"
   head "https://github.com/speakeasy-api/openapi.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "e47599c407053923c4d6a539a3ded2ade5d656516a7d313bcda769021c5e6618"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e47599c407053923c4d6a539a3ded2ade5d656516a7d313bcda769021c5e6618"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "e47599c407053923c4d6a539a3ded2ade5d656516a7d313bcda769021c5e6618"
-    sha256 cellar: :any_skip_relocation, sonoma:        "7d09482b69ec752dc60f62fbb70b0237f9c827f54022345799594432b5398f2a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "67bd66ac7bd342f38ef15a99f4ef521f478adbf8c158087aaf03a5dd51192e1b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f1de58a6a94bd526300796c1ab0dacac750562647fcb6667c8bac5b77ae561a5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "83a3c604a163c19dc6f47dcaea97927b85f208fa844263f3b28437a8b8d927ac"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "83a3c604a163c19dc6f47dcaea97927b85f208fa844263f3b28437a8b8d927ac"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "83a3c604a163c19dc6f47dcaea97927b85f208fa844263f3b28437a8b8d927ac"
+    sha256 cellar: :any_skip_relocation, sonoma:        "5a9958a75c04009873883fb391fa3a67be803283b414d45651b3eb5882e8ba2d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "d806bc4c9bae99c031f1b5439f356d8c0ac29a6eb980ab9df516763c4e721cd4"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "cd108566e52abf19b3388fd308153267cdc470e0b5bd9497af3fb3121e46f15a"
   end
 
   depends_on "go" => :build

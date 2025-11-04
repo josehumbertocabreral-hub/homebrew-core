@@ -1,17 +1,17 @@
 class Ocicl < Formula
   desc "OCI-based ASDF system distribution and management tool for Common Lisp"
   homepage "https://github.com/ocicl/ocicl"
-  url "https://github.com/ocicl/ocicl/archive/refs/tags/v2.7.7.tar.gz"
-  sha256 "0c7959d2db9a1a7b8fd3ef7bbe4b673e2b5fd4402a5cb3e780d22f610ef059fc"
+  url "https://github.com/ocicl/ocicl/archive/refs/tags/v2.8.3.tar.gz"
+  sha256 "fd14fc5eb9f426dc462961bc7a85dbde4004701ee14fdb34f109044d25e5f686"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "935567b2474f291cf8ee097ab8ac9954934be5172dde079b8e12846675a9bb21"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "413e509be1452d0cc71042f8f1a8cc05a71c491ee3dea4ebff650639bcc893c8"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "9559132b0fd171ff533181162b0e717c0c08cfc84f2383cffb9fcc50904a9272"
-    sha256 cellar: :any_skip_relocation, sonoma:        "2d0994ee293b54079c3c859544ac99bc63a80e332329d38e1cd37d9dbee689be"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "ed98e1fcfc08eea7ceea7585ae369bd0b40e6024004ff3d389ea7046147fe270"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "72606b36bb9531611b619d06197c71be160c6c18f67e83ef6af9e8c0b5f4f294"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "34e0df2787f1c59f4ce17c9c1732ba2aca6535e53a98ab747345ad93778ae287"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "068c1e894bef33a492b19f94fc4d37ee123a1d4f4c5ccca2a2d5752c6683d8e9"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "26fabdcec6f447415119c38b4109547bcf2444003585fa3cde626f2f7323de0e"
+    sha256 cellar: :any_skip_relocation, sonoma:        "e443287661d263c86588a3a96cd150f2c5e0f1fe4d95b4f1e7c22c43f82774d1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "f011159a87ae06993c3f3958bb87a034d4cc316a91d7d1c3d76402813b62f0af"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "173d1504594e8936ba58bf956fd4a107693dfda8ccd1fd68ca1e36baac73a96d"
   end
 
   depends_on "sbcl"

@@ -1,8 +1,8 @@
 class Renovate < Formula
   desc "Automated dependency updates. Flexible so you don't need to be"
   homepage "https://github.com/renovatebot/renovate"
-  url "https://registry.npmjs.org/renovate/-/renovate-41.148.0.tgz"
-  sha256 "63a140c442cd9dd5ed65ca4ff575f21bed799142cc9a12a7f02686b289a1a386"
+  url "https://registry.npmjs.org/renovate/-/renovate-41.151.0.tgz"
+  sha256 "00cad95a03579609e21f4a28f93e0294945c712256b4232feea1ef4bdfba21e3"
   license "AGPL-3.0-only"
 
   # There are thousands of renovate releases on npm and the page the `Npm`
@@ -17,12 +17,12 @@ class Renovate < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "aa65c3c38ebf15ad3e0db194e15b74174358c60c6b63d5a1eaa15791ec3522b5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ff5290b2782294a76a7c356f855dbb13b3dd52425d0f56686ca9aa8f263e72ce"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "e3e1628d8f50426e7c2f8ef158905983cdcdf5262818df3c5a3fb3d351f4e93a"
-    sha256 cellar: :any_skip_relocation, sonoma:        "ce3d16a2e7dd76c0376e3f43633aa9ee67d86eacc1a19149a6f02dd45baf7190"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "51538b500ca834c52f814d2f35d7dbb60a3c538efeebb400c23d31212032d4e0"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ed48f53c760f6472f4d0209355f6cf32aa9a79e5881b58da6a6e1af2f870a090"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "6ed88c2b336168c7f82d89826a481392ad99c6b609b5d5c219e0fdaa0dd81f39"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "81cffd523d21d32b2e32e43d47d38364e31ec38de163f12f3c438ff3e3ada9b6"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "b381f4eb03853ba404eb8bd6a257c8a55e49ab01908016386b416f7b41f8d005"
+    sha256 cellar: :any_skip_relocation, sonoma:        "658af7e2f793c61b9063099ea446df39ed26c958d180c7de7b7718f6a837f2b5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "c9889dfd2745fd8e8151cf20d8d34980dd8549adec226f2551ca6cd7e894d6f3"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "09ec3be72cab74902b7e43f6c545e92fe4e7bdfbd67744864dd203ca060528f9"
   end
 
   depends_on "node@22"

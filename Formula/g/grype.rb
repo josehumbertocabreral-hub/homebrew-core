@@ -1,18 +1,18 @@
 class Grype < Formula
   desc "Vulnerability scanner for container images and filesystems"
   homepage "https://github.com/anchore/grype"
-  url "https://github.com/anchore/grype/archive/refs/tags/v0.100.0.tar.gz"
-  sha256 "695f9fe9b446a5cd7fbe85510279a8a7513bfe840beb96334c8540871bab7cbd"
+  url "https://github.com/anchore/grype/archive/refs/tags/v0.101.1.tar.gz"
+  sha256 "d5bf014728f975b0a281d797aa12a18103013730a5fe95e66eae499c05d2bc42"
   license "Apache-2.0"
   head "https://github.com/anchore/grype.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "9977777b6fddf6b1d0fb6d3c55b5ea34c6f8bb80894805d2026f591e45ef3eb6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6fdcfb0de261b70ac073a4eeaed6c3165fec942b18f408dea7b551a5d9e6ae92"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "725d3199d423fe6cbd7fa8cb095ecf686715dd1cf6cda6e33b81f6e30e6fbaa2"
-    sha256 cellar: :any_skip_relocation, sonoma:        "0f737ce42d4bfea1374081769bf321778dac502733f432b6d55edea4336d7ccb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "9bd9023fe58a58aeba721771fbe80c4a2811d095c4d8f28657d95f2027d0b4b0"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1b591bd18cfdc75646ec82cbef57871ee4e43b5534c8ce6e865751c72dbb2dad"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "032f5dfebd957d2bc42a77a90894af3c5b33036f2ce82a8c974766c5f5d123d7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "10e6917c168272234c3e8c26b45785e2cb51d958835eb3457409abd8b6107318"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "74278d02d7fbba746fe73b9def700dd0ded7c120a478bda50577bead8ed7bd97"
+    sha256 cellar: :any_skip_relocation, sonoma:        "4f4dfd3cc9224d7f8d36c70ee83c5790e5ab90d0afcc48915f3d72504b88da94"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "16241a54deed4f14d15a3cd729fcfac660e95ce1cd501537faaa5827eda01367"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8a4ed8fa9b30b1a5582da40fbd622f62aee54f4342c3ca48c86306b5d17c4abf"
   end
 
   depends_on "go" => :build

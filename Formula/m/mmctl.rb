@@ -1,8 +1,8 @@
 class Mmctl < Formula
   desc "Remote CLI tool for Mattermost server"
   homepage "https://github.com/mattermost/mattermost"
-  url "https://github.com/mattermost/mattermost/archive/refs/tags/v10.12.0.tar.gz"
-  sha256 "46126594d5a8074c978cff3c8e1813a1bb788f7cb9fb0efb005f5334f44ab496"
+  url "https://github.com/mattermost/mattermost/archive/refs/tags/v11.0.2.tar.gz"
+  sha256 "bcba98d4cadb880a678bab9f86455d318fa5b8815a9054f467f099bec9d4deb7"
   license all_of: ["AGPL-3.0-only", "Apache-2.0"]
   head "https://github.com/mattermost/mattermost.git", branch: "master"
 
@@ -12,12 +12,12 @@ class Mmctl < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "ab865f036afd3924924c274d7192eb66584ab3584a58934b4fe3a2f9de75da44"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ab865f036afd3924924c274d7192eb66584ab3584a58934b4fe3a2f9de75da44"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "ab865f036afd3924924c274d7192eb66584ab3584a58934b4fe3a2f9de75da44"
-    sha256 cellar: :any_skip_relocation, sonoma:        "0bdc11474696c25280de6975f2626e108dcd7292f23d428461f7b51ba06a0f3e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "243afd23875d6070f76236702d258542731030814718b905729469f30540bb73"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4732c675431bae793e23c1a0549ef003440a49f931017bb28e87066d3882c70c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "65f01978a48ed92633aa93c511b8447dc061d6f281dd01150c4d780f3513805c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "65f01978a48ed92633aa93c511b8447dc061d6f281dd01150c4d780f3513805c"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "65f01978a48ed92633aa93c511b8447dc061d6f281dd01150c4d780f3513805c"
+    sha256 cellar: :any_skip_relocation, sonoma:        "21aabeea9c8af22791a156fa40c58b62fb76352d48bab2cc5ca70e2dfd24a1b9"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "fcc2f4560af89d282257027bfd214a3e85d1a63c82a43a5d547445cb54517e59"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "bd92758bcd67a78ca78c2cf4a1259efb2049f9e7a189309ed77be95c3d7db628"
   end
 
   depends_on "go" => :build
